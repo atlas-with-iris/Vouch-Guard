@@ -1,0 +1,30 @@
+{
+  "name": "vouch-guard",
+  "version": "1.0.0",
+  "description": "Governance guard for Claude Managed Agents. Evaluates every tool call before execution. ACCEPTED flows. RESTRICTED steers. BLOCKED stops.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "vouch",
+    "ai-governance",
+    "ai-safety",
+    "agent-security",
+    "managed-agents",
+    "claude",
+    "guardrails",
+    "model-context-protocol"
+  ],
+  "author": "Atlas with Iris <jordan@atlaswithiris.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/atlas-with-iris/vouch-guard"
+  },
+  "peerDependencies": {
+    "@anthropic-ai/sdk": ">=0.30.0"
+  },
+  "dependencies": {}
+}
